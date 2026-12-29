@@ -1,0 +1,317 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "account": "0x13702F71c9f2c37Aae63D014eCe4207691fe149d",
+  "steps": {
+    "deploy": {
+      "type": "Deploy",
+      "hash": "0x0d377520ce3bd39d666c4dd9ac11f5373e04426b5b0788a350fb4fd0fa03fdb4",
+      "block": 12433072,
+      "gasUsed": 14456640,
+      "gasPriceGwei": 0.05,
+      "seconds": 7.1,
+      "address": "0x385Fd4D784C83966B3a511509E742474b502DcCA"
+    },
+    "create-paid-1": {
+      "type": "Create campaign",
+      "hash": "0xa160536bb1525234a49957f100714a6cdeff6acd26c9d067b7461da89a43f6e3",
+      "block": 12433073,
+      "gasUsed": 1687024,
+      "gasPriceGwei": 0.05,
+      "seconds": 12.4,
+      "campaign": 0
+    },
+    "donate-goal-1": {
+      "type": "Donate, reaching the goal",
+      "hash": "0x531dbf4d92db108fee537825d34210a10ed9fe620142bf31d5df7b44bf90452b",
+      "block": 12433074,
+      "gasUsed": 1139888,
+      "gasPriceGwei": 1,
+      "seconds": 11.1
+    },
+    "payout-1": {
+      "type": "Payout",
+      "hash": "0x9ec52cb890663c50d0b06e12c38a016f413c66ccca0032a782c05f92528e7c88",
+      "block": 12433075,
+      "gasUsed": 163816,
+      "gasPriceGwei": 1,
+      "seconds": 36
+    },
+    "create-refund-1": {
+      "type": "Create campaign",
+      "hash": "0xe7d79fb36c9c37c9ead3bb6d6ac3f31024a5651c03b81c7ef5c1d933ec1b5b58",
+      "block": 12433076,
+      "gasUsed": 1501184,
+      "gasPriceGwei": 1.000000001,
+      "seconds": 12.1,
+      "campaign": 1
+    },
+    "donate-1": {
+      "type": "Donate, below the goal",
+      "hash": "0x1eb2a37338ec7c9ecf29d0e0dfe209e2ad715fa229eb4526a31a9dfe1a4f471d",
+      "block": 12433077,
+      "gasUsed": 833339,
+      "gasPriceGwei": 1,
+      "seconds": 12
+    },
+    "delete-1": {
+      "type": "Delete campaign",
+      "hash": "0x50b781544aeb8c2d9dca93720e1f368a25ee6027d3a6461f2aa9d963f38fbf68",
+      "block": 12433078,
+      "gasUsed": 132901,
+      "gasPriceGwei": 1,
+      "seconds": 11.1
+    },
+    "refund-1": {
+      "type": "Claim refund",
+      "hash": "0x77690e2e5a1538766b4d3305cae0556d1b2abfd20e473cf24188593c7767e436",
+      "block": 12433116,
+      "gasUsed": 187534,
+      "gasPriceGwei": 1,
+      "seconds": 14.3
+    },
+    "create-paid-2": {
+      "type": "Create campaign",
+      "hash": "0x94c9257bd369aee18264e92de8a91c86cab1278a8968131f2ce1aab67a09cd2c",
+      "block": 12433117,
+      "gasUsed": 1501184,
+      "gasPriceGwei": 0.049999999,
+      "seconds": 11.3,
+      "campaign": 2
+    },
+    "donate-goal-2": {
+      "type": "Donate, reaching the goal",
+      "hash": "0xc9554ecb3602c33cd8b039b0e45d9f0e11812d976cb18a5fe21a09a4d14ca4f5",
+      "block": 12433118,
+      "gasUsed": 944060,
+      "gasPriceGwei": 1,
+      "seconds": 11.4
+    },
+    "payout-2": {
+      "type": "Payout",
+      "hash": "0xa46092c5977fd0bd5bd7eb495a42a70ef34c33cf0924a14a22ab2f300883e193",
+      "block": 12433119,
+      "gasUsed": 65908,
+      "gasPriceGwei": 0.050000019,
+      "seconds": 12.8
+    },
+    "create-refund-2": {
+      "type": "Create campaign",
+      "hash": "0x998e9dfa399817a0ce110f086f220f204940b008d4ec4eacb931f8531e92cf62",
+      "block": 12433120,
+      "gasUsed": 1501184,
+      "gasPriceGwei": 0.100000019,
+      "seconds": 10.1,
+      "campaign": 3
+    },
+    "donate-2": {
+      "type": "Donate, below the goal",
+      "hash": "0xfbd5d3b86036b940ef201ff46cd56788203f6b04b5fec4ed821fb1985ef47fbe",
+      "block": 12433121,
+      "gasUsed": 833339,
+      "gasPriceGwei": 0.00100002,
+      "seconds": 4.9
+    },
+    "delete-2": {
+      "type": "Delete campaign",
+      "hash": "0x6ff469d7f0695beb788f073017bdbabc9de761bc60731311ee38b6365f8eb09b",
+      "block": 12433122,
+      "gasUsed": 132901,
+      "gasPriceGwei": 0.001000021,
+      "seconds": 11
+    },
+    "refund-2": {
+      "type": "Claim refund",
+      "hash": "0x7e713f1ac43cf1f27544390a15c306c1611969910052a6e4a63959c33afeada5",
+      "block": 12433123,
+      "gasUsed": 187534,
+      "gasPriceGwei": 1,
+      "seconds": 7.3
+    },
+    "create-paid-3": {
+      "type": "Create campaign",
+      "hash": "0x3d5157de37efefb2d7c6e12d47ba0f8b87dfcffa68493164de8c03d5aa12e6b9",
+      "block": 12433124,
+      "gasUsed": 1501184,
+      "gasPriceGwei": 0.010000021,
+      "seconds": 11.1,
+      "campaign": 4
+    },
+    "donate-goal-3": {
+      "type": "Donate, reaching the goal",
+      "hash": "0x4f73c4be26a6ab89b77362897c760dd7604fdc4db564625c197606cedb2048c4",
+      "block": 12433125,
+      "gasUsed": 944060,
+      "gasPriceGwei": 0.05,
+      "seconds": 10.9
+    },
+    "payout-3": {
+      "type": "Payout",
+      "hash": "0xf1b73851b9f437c63cdf497d6d0666bdf68954ec3698304fdc41349ae666cddb",
+      "block": 12433126,
+      "gasUsed": 65908,
+      "gasPriceGwei": 0.001000022,
+      "seconds": 11.2
+    },
+    "create-refund-3": {
+      "type": "Create campaign",
+      "hash": "0xa3ecfa93bbd590454bb95f169ef5563a67d86ff08ccdea4144d816ca34803627",
+      "block": 12433127,
+      "gasUsed": 1501184,
+      "gasPriceGwei": 0.250000022,
+      "seconds": 13.8,
+      "campaign": 5
+    },
+    "donate-3": {
+      "type": "Donate, below the goal",
+      "hash": "0x7ef49b0fd58f9e637cafd8dabe2ac9665f664da81d1d56b5199c7ba9de0c79c1",
+      "block": 12433128,
+      "gasUsed": 833339,
+      "gasPriceGwei": 0.05,
+      "seconds": 9.7
+    },
+    "delete-3": {
+      "type": "Delete campaign",
+      "hash": "0x1105efffa9bbafb9300c993f5306e5e66c3ddd7c825cdeeaca093436ad24c29a",
+      "block": 12433129,
+      "gasUsed": 132901,
+      "gasPriceGwei": 0.001000023,
+      "seconds": 12.5
+    },
+    "refund-3": {
+      "type": "Claim refund",
+      "hash": "0xcf27b74970f07733216608e09a3143856e4b81f445de721913b0ca0d937a2a80",
+      "block": 12433130,
+      "gasUsed": 187534,
+      "gasPriceGwei": 0.05,
+      "seconds": 4.6
+    },
+    "create-paid-4": {
+      "type": "Create campaign",
+      "hash": "0x5b7fa3a06149bc1b21b8444d29f9ce11a2dba4807fda20f0841e0ad99d193db6",
+      "block": 12433131,
+      "gasUsed": 1501184,
+      "gasPriceGwei": 0.05,
+      "seconds": 12.3,
+      "campaign": 6
+    },
+    "donate-goal-4": {
+      "type": "Donate, reaching the goal",
+      "hash": "0xba64b40b29ea19be367065920c87e4a42daa7f8b6e71dc2c2e1c704f8de32306",
+      "block": 12433133,
+      "gasUsed": 944060,
+      "gasPriceGwei": 0.050000001,
+      "seconds": 15.9
+    },
+    "payout-4": {
+      "type": "Payout",
+      "hash": "0x56e0624367a33c5a6db55fa9a80346578fcccb94df5c07872ac03ee86e12ab9a",
+      "block": 12433134,
+      "gasUsed": 65908,
+      "gasPriceGwei": 0.001000025,
+      "seconds": 12.3
+    },
+    "create-refund-4": {
+      "type": "Create campaign",
+      "hash": "0xe4c4c094e395adc098eb946d2f85b6f9d176cb662903929d91a97e37aa91d1dc",
+      "block": 12433135,
+      "gasUsed": 1501184,
+      "gasPriceGwei": 0.050000001,
+      "seconds": 12.9,
+      "campaign": 7
+    },
+    "donate-4": {
+      "type": "Donate, below the goal",
+      "hash": "0x668bd711cdd1a939c27aab1920edc909df6b61a0c35c0562cc91aa0b5bb3abe6",
+      "block": 12433136,
+      "gasUsed": 833339,
+      "gasPriceGwei": 0.050000001,
+      "seconds": 22.1
+    },
+    "delete-4": {
+      "type": "Delete campaign",
+      "hash": "0x4d73d4be1ca7f632e32c2c9ca0d94a44583091ce3323a48f8b3a58a74cd043a8",
+      "block": 12433137,
+      "gasUsed": 132901,
+      "gasPriceGwei": 0.001000028,
+      "seconds": 12.2
+    },
+    "refund-4": {
+      "type": "Claim refund",
+      "hash": "0x80bdeb71d21a200aaa7566b0cdff46c6191e7850f9545e3ec53be4ffc541b16f",
+      "block": 12433138,
+      "gasUsed": 187534,
+      "gasPriceGwei": 0.001000028,
+      "seconds": 12.6
+    },
+    "create-paid-5": {
+      "type": "Create campaign",
+      "hash": "0x9a3487a0570d39599aab34d0a0a2ea91ee33bf37b6e3f0feae4000ed7e61d174",
+      "block": 12433139,
+      "gasUsed": 1501184,
+      "gasPriceGwei": 0.150000028,
+      "seconds": 11.2,
+      "campaign": 8
+    },
+    "donate-goal-5": {
+      "type": "Donate, reaching the goal",
+      "hash": "0x621d7687c8c252ed08311581b3ea3c7df38b5ad02c37ae750cbf25f626b20993",
+      "block": 12433140,
+      "gasUsed": 944060,
+      "gasPriceGwei": 0.05,
+      "seconds": 11.2
+    },
+    "payout-5": {
+      "type": "Payout",
+      "hash": "0x06a444857cbb77c6f8e35fc08af264480cfcfe1573dcf2c2b7d952224b8391d7",
+      "block": 12433141,
+      "gasUsed": 65908,
+      "gasPriceGwei": 0.00100003,
+      "seconds": 10.8
+    },
+    "create-refund-5": {
+      "type": "Create campaign",
+      "hash": "0x6ae4cddfb882174dbdccf68f29d24dd79981c5b5cbd57d00775245e2903de2a7",
+      "block": 12433142,
+      "gasUsed": 1501184,
+      "gasPriceGwei": 0.00100003,
+      "seconds": 12.5,
+      "campaign": 9
+    },
+    "donate-5": {
+      "type": "Donate, below the goal",
+      "hash": "0xbd289bfdb08316c203a564bf0b7c18e5fa8b08e6f35c08bfcfa129a80bc76f28",
+      "block": 12433143,
+      "gasUsed": 833339,
+      "gasPriceGwei": 0.02000001,
+      "seconds": 10.7
+    },
+    "delete-5": {
+      "type": "Delete campaign",
+      "hash": "0x7d72138dfd676aa1dfad7fbc6b6236c1670cd28d697692577fa2e3666c86ab18",
+      "block": 12433144,
+      "gasUsed": 132901,
+      "gasPriceGwei": 0.05,
+      "seconds": 12.5
+    },
+    "refund-5": {
+      "type": "Claim refund",
+      "hash": "0xa587878c97eaf1de4844bbe2164ff1f13472abd3f514738aa70471e38df9710a",
+      "block": 12433145,
+      "gasUsed": 187534,
+      "gasPriceGwei": 0.05,
+      "seconds": 6.2
+    },
+    "withdraw-fees": {
+      "type": "Withdraw fees",
+      "hash": "0x059cf4671b5c631c5734abcda478a85ab528675bfed753132d68b7b542bb4297",
+      "block": 12433146,
+      "gasUsed": 42395,
+      "gasPriceGwei": 0.05,
+      "seconds": 11.1
+    }
+  },
+  "contract": "0x385Fd4D784C83966B3a511509E742474b502DcCA",
+  "finished": "2026-12-29T00:06:01.789Z",
+  "balanceLeft": "0.0"
+}

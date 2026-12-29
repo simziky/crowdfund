@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
+* html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.home_main {
+  height: 100%;
+  position: relative;
+  z-index: 0;
+  background-image: url("../screenshots/crowd2.jpg");
+  background-size: contain;
+  
+}
+.home_main::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.774);
+  width: 100%;
+  height: 100%;
+
+}
+
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
